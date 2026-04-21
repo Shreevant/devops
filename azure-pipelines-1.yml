@@ -1,0 +1,11 @@
+trigger:
+- main
+
+pool:
+  name: Default   # self-hosted agent
+
+steps:
+- task: Maven@3
+  inputs:
+    mavenPomFile: 'pom.xml'
+    goals: 'clean package'
